@@ -1,3 +1,7 @@
 Welcome to the learning-vim wiki!
 
-TODO
+Start vim with vimrc disabled
+-----------------------------
+```Shell
+vim -u NONE -N
+```
