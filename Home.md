@@ -1,3 +1,6 @@
+Learning Vim
+============
+
 Welcome to the learning-vim wiki!
 
 Start vim with vimrc disabled
