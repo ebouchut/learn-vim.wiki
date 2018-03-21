@@ -16,5 +16,3 @@ Measure startup time
 vim --startuptime
 ```
 
-
-.
