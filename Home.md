@@ -15,3 +15,6 @@ Measure startup time
 ```Shell
 vim --startuptime
 ```
+
+
+.
