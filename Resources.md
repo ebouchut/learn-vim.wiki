@@ -6,7 +6,7 @@
 * [Vimrc Fu](https://vimrcfu.com/): Useful vimrc snippets and vim tips
 * [VimGenius](http://www.vimgenius.com/): Flashcard-style game designed to make you faster in Vim
 * *[Vim Essentials Articles Videos Resources](https://www.reddit.com/r/vim/comments/4dlacf/vim_essentials_articles_videos_ressources/)*
-* [Free Programming Books  Vim](https://github.com/EbookFoundation/free-programming-books/blob/master/books/free-programming-books.md#vim)
+* [Free Programming Books - Vim](https://github.com/EbookFoundation/free-programming-books/blob/master/books/free-programming-books.md#vim)
 
 ## Videos
 
