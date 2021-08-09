@@ -6,16 +6,12 @@
 * [Vimrc Fu](https://vimrcfu.com/): Useful vimrc snippets and vim tips
 * [VimGenius](http://www.vimgenius.com/): Flashcard-style game designed to make you faster in Vim
 * *[Vim Essentials Articles Videos Resources](https://www.reddit.com/r/vim/comments/4dlacf/vim_essentials_articles_videos_ressources/)*
-
-## Vim Plugins
-
-### Fugitive
-* [VimCasts: Fugitive Series](http://vimcasts.org/blog/2011/05/the-fugitive-series/)
+* [Free Programming Books  Vim](https://github.com/EbookFoundation/free-programming-books/blob/master/books/free-programming-books.md#vim)
 
 ## Videos
 
-* [Vim Casts](http://vimcasts.org/)
-
+* [Vim Casts](http://vimcasts.org/) ⭐️
+* [Vim Courses at Upcase](https://thoughtbot.com/upcase/vim) Free ⭐️
 * [Derek Wyatt's Videos on Vimeo](https://vimeo.com/user1690209/videos)
 * [Derek Wyatt's Tutorials](http://derekwyatt.org/vim/tutorials/)
 * [Loco Screencasts](http://lococast.net/archives/category/screencast)
