@@ -11,7 +11,7 @@
 ## Videos
 
 * [Vim Casts](http://vimcasts.org/) ⭐️
-* [Vim Courses at Upcase](https://thoughtbot.com/upcase/vim) Free ⭐️
+* [Vim Courses at Upcase](https://thoughtbot.com/upcase/vim) ⭐️
 * [Derek Wyatt's Videos on Vimeo](https://vimeo.com/user1690209/videos)
 * [Derek Wyatt's Tutorials](http://derekwyatt.org/vim/tutorials/)
 * [Loco Screencasts](http://lococast.net/archives/category/screencast)
